@@ -1,0 +1,88 @@
+.container {
+    text-align: center;       /* Centraliza o texto e botão */
+    background-color: #2a8794; /* Fundo claro */
+    padding: 20px;             /* Espaço interno */
+    border-radius: 30px;       /* Bordas arredondadas */
+    width: 300px;              /* Largura da caixa */
+    margin: 30px auto;         /*Centraliza a div na página */
+    box-shadow: 0px 4px 8px rgba(23, 150, 23, 0.2); /* Sombra para dar profundidade */
+}
+
+
+/* Parágrafo estilizado*/
+.container h1 { /* seletor descendente = elementos que estão dentro de outro elemento */
+
+    color: #e41b17;       /* Vermelho Coca-Cola */
+
+    font-family: Arial, sans-serif; 
+
+    font-size: 20px;
+
+}
+
+.container img { /* Aqui a imagem desce 0px, só uma demonstração */
+
+  margin-top: 0px;
+
+}
+
+/* Estilo do botão */
+
+.container button {
+
+    background-color: #e41b17; /* Vermelho Coca-Cola */
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 20px;
+
+    font-size: 16px;
+
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    margin-top: 15px;
+
+    /*margin: 15px 20px; /* Em cima e em baixo 15px, esquerda e direita 20px */
+
+}
+
+
+
+/* Efeito de hover no botão */
+
+.container button:hover {
+
+    background-color: hwb(0 63% 25%); /* Vermelho mais escuro */
+
+}
+
+/* Responsivo para telas pequenas (ex: celulares) */
+
+@media (max-width: 500px) {
+
+    .container {
+
+        width: 90%;       /* container ocupa quase toda a tela */
+
+        padding: 20px;    /* diminui o padding */
+
+    }
+
+    .container img {
+
+        width: 100%;      /* imagem ocupa toda a largura disponível */
+
+        max-width: 250px; /* limite para não ficar gigante */
+
+    }
+
+    .container h1 {
+
+        font-size: 20px;  /* título menor */
+
+    }
+  }    
